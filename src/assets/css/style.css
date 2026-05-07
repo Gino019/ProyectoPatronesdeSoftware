@@ -1,0 +1,152 @@
+
+:root {
+    --bg-body: #0f172a;
+    --accent-cyan: #22d3ee;
+    --text-primary: #f8fafc;
+    --text-secondary: #94a3b8;
+}
+
+body {
+    background-color: var(--bg-body);
+    color: var(--text-primary);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar-nexus {
+    background-color: #1e293b !important;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.text-cyan {
+    color: var(--accent-cyan);
+}
+
+.book-card {
+    width: 145px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.book-card:hover {
+    transform: scale(1.05);
+}
+
+.book-cover {
+    width: 145px;
+    height: 200px;
+    border-radius: 6px;
+    overflow: hidden;
+    position: relative;
+    background: #1e293b;
+}
+
+.book-cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.book-cover .no-cover {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3rem;
+    background: #1e293b;
+}
+
+.badge-status {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    padding: 4px 8px;
+    border-radius: 999px;
+    font-size: 0.65rem;
+    font-weight: bold;
+    z-index: 2;
+}
+
+.badge-digital {
+    background: #22d3ee;
+    color: #0f172a;
+}
+
+.badge-local {
+    background: #10b981;
+    color: white;
+}
+
+.book-card-body {
+    padding: 5px 0;
+}
+
+.book-author {
+    font-size: 0.8rem;
+    display: block;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.book-cat-label {
+    font-size: 0.7rem;
+    color: var(--accent-cyan);
+}
+
+.books-scroll {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    padding: 10px 0;
+    scrollbar-width: thin;
+}
+
+.category-section {
+    margin-bottom: 2rem;
+}
+
+.category-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+}
+
+.category-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.star-rating {
+    display: inline-flex;
+    flex-direction: row-reverse;
+    gap: 5px;
+}
+
+.star-rating input {
+    display: none;
+}
+
+.star-rating label {
+    cursor: pointer;
+    font-size: 1.5rem;
+    color: #ddd;
+}
+
+.star-rating label:hover,
+.star-rating label:hover ~ label,
+.star-rating input:checked ~ label {
+    color: #ffc107;
+}
+
+.comment-card {
+    background: rgba(255,255,255,0.05);
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.book-card-link {
+    text-decoration: none;
+    color: inherit;
+}
